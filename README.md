@@ -72,11 +72,4 @@ npm run api # inicia manualmente a API em http://127.0.0.1:3001
 Ainda não há testes implementados: eles serão adicionados e documentados após
 a validação desta etapa.
 
-## Checklist — Etapa 1
-
-- [x] Definir arquitetura e pastas do projeto.
-- [x] Configurar TypeScript e Playwright Test.
-- [x] Preparar configuração de ambiente e exclusão de segredos no Git.
-- [x] Documentar tecnologias, pré-requisitos e comandos.
-- [ ] Instalar dependências e verificar a configuração localmente.
-- [ ] Validar esta etapa antes de avançar para a Etapa 2.
+ 
