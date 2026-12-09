@@ -18,6 +18,20 @@ async function expectPost(response: APIResponse, expected: PostInput): Promise<P
 }
 
 test.describe("Posts API", () => {
+  test("GET / retorna informacoes da API", async ({ request }) => {
+    const response = await request.get("/");
+
+    expect(response.status()).toBe(200);
+    await expect(response.json()).resolves.toEqual({
+      name: "QA API Integration Demo",
+      status: "running",
+      endpoints: {
+        health: "/health",
+        posts: "/posts",
+      },
+    });
+  });
+
   test("GET /health retorna status da API", async ({ request }) => {
     const api = new ApiClient(request);
     const response = await api.health();

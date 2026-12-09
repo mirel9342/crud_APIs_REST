@@ -73,6 +73,18 @@ export const server = http.createServer(async (request, response) => {
   const url = new URL(request.url ?? "/", "http://127.0.0.1").pathname;
 
   try {
+    if (method === "GET" && url === "/") {
+      sendJson(response, 200, {
+        name: "QA API Integration Demo",
+        status: "running",
+        endpoints: {
+          health: "/health",
+          posts: "/posts",
+        },
+      });
+      return;
+    }
+
     if (method === "GET" && url === "/health") {
       sendJson(response, 200, { status: "ok" });
       return;

@@ -60,6 +60,8 @@ npm run report    # abre o relatório HTML após a execução
 A API de demonstração é executada automaticamente pelo Playwright antes da
 suíte. Ela usa dados em memória e permite validar cenários CRUD reais sem
 dependência de serviços externos.
+Ao iniciar a API manualmente, `GET /` exibe um resumo JSON dos endpoints
+disponíveis; `GET /health` verifica a saúde e `GET /posts` lista os posts.
 
 ```bash
 npm run test:api
