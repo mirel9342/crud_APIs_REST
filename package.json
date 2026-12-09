@@ -1,0 +1,20 @@
+{
+  "name": "qa-api-integration",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Automacao de testes de integracao de APIs com TypeScript e Playwright",
+  "scripts": {
+    "test": "playwright test",
+    "test:api": "playwright test tests/api",
+    "api": "node --experimental-strip-types src/server/demo-api.ts",
+    "report": "playwright show-report",
+    "typecheck": "tsc --noEmit"
+  },
+  "devDependencies": {
+    "@playwright/test": "latest",
+    "@types/node": "latest",
+    "dotenv": "latest",
+    "typescript": "latest"
+  }
+}
